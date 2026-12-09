@@ -1,0 +1,25 @@
+<svg width="24" height="24" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hoja 1 (Arriba, más gruesa y curva) -->
+  <g transform="rotate(0 30 30)">
+    <!-- Cuerpo verde claro (más ancho arriba) -->
+    <path fill="#22C55E" d="M 16 18 C 21 3, 38 3, 45 16 C 36 21, 24 20, 16 18 Z"/>
+    <!-- Sombra verde esmeralda (más ancha abajo) -->
+    <path fill="#16A34A" d="M 16 18 C 25 11, 36 11, 45 16 C 36 21, 24 20, 16 18 Z"/>
+    <!-- Tallo y nervadura curva más marcada -->
+    <path stroke="#14532D" stroke-width="1.8" stroke-linecap="round" fill="none" d="M 13 21 C 22 12, 33 11, 41 15"/>
+  </g>
+
+  <!-- Hoja 2 (Abajo derecha, girada 120°) -->
+  <g transform="rotate(120 30 30)">
+    <path fill="#22C55E" d="M 16 18 C 21 3, 38 3, 45 16 C 36 21, 24 20, 16 18 Z"/>
+    <path fill="#16A34A" d="M 16 18 C 25 11, 36 11, 45 16 C 36 21, 24 20, 16 18 Z"/>
+    <path stroke="#14532D" stroke-width="1.8" stroke-linecap="round" fill="none" d="M 13 21 C 22 12, 33 11, 41 15"/>
+  </g>
+
+  <!-- Hoja 3 (Abajo izquierda, girada 240°) -->
+  <g transform="rotate(240 30 30)">
+    <path fill="#22C55E" d="M 16 18 C 21 3, 38 3, 45 16 C 36 21, 24 20, 16 18 Z"/>
+    <path fill="#16A34A" d="M 16 18 C 25 11, 36 11, 45 16 C 36 21, 24 20, 16 18 Z"/>
+    <path stroke="#14532D" stroke-width="1.8" stroke-linecap="round" fill="none" d="M 13 21 C 22 12, 33 11, 41 15"/>
+  </g>
+</svg>
